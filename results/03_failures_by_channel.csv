@@ -1,0 +1,7 @@
+channel,attempts,success_rate,failed,insufficient_funds,invalid_pin,limit_exceeded,bank_timeout,switch_down,unknown_reason,system_share_of_failures,system_failed_value_ngn
+p2p_transfer,62353,0.971,1807,769,282,230,385,139,2,0.29,6490860.0
+bank_transfer,45063,0.9073,3970,990,340,1965,513,160,2,0.1695,25364290.0
+airtime,37584,0.9802,744,369,141,0,189,45,0,0.3145,316870.0
+card_payment,24891,0.9297,1749,746,273,267,348,114,1,0.2642,7569210.0
+bill_payment,24829,0.9653,861,428,134,7,225,67,0,0.3391,2264760.0
+pos_withdrawal,12564,0.9448,693,304,94,90,148,56,1,0.2944,3789720.0

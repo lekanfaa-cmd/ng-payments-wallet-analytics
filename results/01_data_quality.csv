@@ -1,0 +1,8 @@
+check_name,failing_rows,result,failing_ids
+duplicate_txn_id,8,FAIL,T0006381 T0021935 T0064977 T0070008 T0115262 T0170204 T0193393 T0199010
+failed_without_reason,6,FAIL,T0064828 T0071688 T0076110 T0093945 T0101220 T0146310
+orphan_user_id,5,FAIL,T0061716 T0067321 T0144984 T0154437 T0189810
+fee_on_unsuccessful_txn,0,PASS,
+non_positive_amount,0,PASS,
+success_with_failure_reason,0,PASS,
+txn_before_signup,0,PASS,

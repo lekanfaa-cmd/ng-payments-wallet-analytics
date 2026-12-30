@@ -1,0 +1,8 @@
+category,transactions,value_ngn,cash_difference_ngn
+matched,99720,2382536400.0,0.0
+late_settlement,60,1977750.0,0.0
+missing_in_processor,40,887720.0,-887720.0
+amount_mismatch,30,841010.0,7590.0
+unknown_reference,25,1154200.0,1154200.0
+duplicate_settlement,15,208850.0,208850.0
+settled_but_failed_in_ledger,10,487320.0,487320.0

@@ -1,0 +1,4 @@
+channel,disputes,disputes_per_10k_txns,pending,refund_rate,median_hours_to_resolve,resolved_within_72h
+bank_transfer,162,39.6,7,0.5935,39.7,0.7548
+card_payment,81,35.0,1,0.625,33.6,0.8125
+pos_withdrawal,30,25.3,0,0.6667,37.0,0.8333

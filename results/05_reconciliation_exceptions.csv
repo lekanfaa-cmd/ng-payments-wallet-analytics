@@ -1,0 +1,181 @@
+ref,channel,status,created_at,ledger_amount,processor_amount,settlement_rows,settlement_date,category
+T0000871,bill_payment,success,2026-01-13 17:40:08,9510.0,6190.0,1,2026-01-14,amount_mismatch
+T0003484,card_payment,success,2026-01-24 17:18:00,12890.0,14530.0,1,2026-01-25,amount_mismatch
+T0004560,bank_transfer,success,2026-01-26 12:15:22,339060.0,336900.0,1,2026-01-27,amount_mismatch
+T0004812,bank_transfer,success,2026-01-26 17:02:20,34250.0,32320.0,1,2026-01-27,amount_mismatch
+T0012741,bill_payment,success,2026-02-07 18:01:59,7650.0,8690.0,1,2026-02-08,amount_mismatch
+T0025096,bill_payment,success,2026-02-26 20:44:26,3600.0,4490.0,1,2026-02-27,amount_mismatch
+T0034654,card_payment,success,2026-03-12 08:26:29,8250.0,11320.0,1,2026-03-13,amount_mismatch
+T0038914,card_payment,success,2026-03-18 20:59:43,1050.0,4410.0,1,2026-03-19,amount_mismatch
+T0048080,bill_payment,success,2026-03-27 11:04:42,4180.0,4110.0,1,2026-03-28,amount_mismatch
+T0062332,bank_transfer,success,2026-04-06 11:10:51,34240.0,32090.0,1,2026-04-07,amount_mismatch
+T0063780,pos_withdrawal,success,2026-04-08 10:49:23,14240.0,16110.0,1,2026-04-09,amount_mismatch
+T0065167,bank_transfer,success,2026-04-10 08:39:53,44770.0,47070.0,1,2026-04-11,amount_mismatch
+T0067697,card_payment,success,2026-04-13 09:59:38,9840.0,5110.0,1,2026-04-14,amount_mismatch
+T0071176,bank_transfer,success,2026-04-17 00:07:22,75880.0,74840.0,1,2026-04-18,amount_mismatch
+T0078416,pos_withdrawal,success,2026-04-23 18:38:18,22330.0,21340.0,1,2026-04-24,amount_mismatch
+T0080194,bill_payment,success,2026-04-25 08:33:16,3190.0,10.0,1,2026-04-26,amount_mismatch
+T0083807,bank_transfer,success,2026-04-26 16:44:15,19160.0,16810.0,1,2026-04-27,amount_mismatch
+T0089635,bill_payment,success,2026-04-28 18:39:10,6600.0,7890.0,1,2026-04-29,amount_mismatch
+T0104409,bank_transfer,success,2026-05-09 09:18:03,12580.0,14200.0,1,2026-05-10,amount_mismatch
+T0105025,bill_payment,success,2026-05-09 19:04:32,17370.0,17730.0,1,2026-05-10,amount_mismatch
+T0111472,bill_payment,success,2026-05-15 21:39:25,4770.0,3680.0,1,2026-05-16,amount_mismatch
+T0132907,bank_transfer,success,2026-05-28 08:24:48,53940.0,58700.0,1,2026-05-29,amount_mismatch
+T0152075,card_payment,success,2026-06-05 11:02:34,19280.0,23040.0,1,2026-06-06,amount_mismatch
+T0155457,bank_transfer,success,2026-06-08 07:58:56,33480.0,31390.0,1,2026-06-09,amount_mismatch
+T0156022,bill_payment,success,2026-06-08 15:30:19,5150.0,6860.0,1,2026-06-09,amount_mismatch
+T0168481,card_payment,success,2026-06-17 16:23:36,9790.0,7350.0,1,2026-06-18,amount_mismatch
+T0173083,card_payment,success,2026-06-20 14:12:29,10590.0,10980.0,1,2026-06-21,amount_mismatch
+T0177005,bill_payment,success,2026-06-22 18:03:23,11950.0,14270.0,1,2026-06-23,amount_mismatch
+T0178219,card_payment,success,2026-06-23 12:37:45,3520.0,6640.0,1,2026-06-24,amount_mismatch
+T0178874,card_payment,success,2026-06-23 18:23:07,7900.0,9530.0,1,2026-06-24,amount_mismatch
+T0009263,card_payment,success,2026-01-31 03:01:03,14390.0,14390.0,2,2026-02-01,duplicate_settlement
+T0020465,card_payment,success,2026-02-23 09:26:22,8180.0,8180.0,2,2026-02-24,duplicate_settlement
+T0031960,card_payment,success,2026-03-06 12:59:00,15170.0,15170.0,2,2026-03-07,duplicate_settlement
+T0033690,bill_payment,success,2026-03-10 10:39:15,6450.0,6450.0,2,2026-03-11,duplicate_settlement
+T0034973,bank_transfer,success,2026-03-12 18:37:45,39680.0,39680.0,2,2026-03-13,duplicate_settlement
+T0036280,bank_transfer,success,2026-03-15 01:41:32,5020.0,5020.0,2,2026-03-16,duplicate_settlement
+T0044920,card_payment,success,2026-03-25 14:37:48,3570.0,3570.0,2,2026-03-26,duplicate_settlement
+T0060343,bill_payment,success,2026-04-03 10:18:46,5980.0,5980.0,2,2026-04-04,duplicate_settlement
+T0085449,pos_withdrawal,success,2026-04-27 10:50:24,8100.0,8100.0,2,2026-04-28,duplicate_settlement
+T0138169,bill_payment,success,2026-05-29 17:10:35,850.0,850.0,2,2026-05-30,duplicate_settlement
+T0141133,card_payment,success,2026-05-30 13:58:36,11790.0,11790.0,2,2026-05-31,duplicate_settlement
+T0141449,pos_withdrawal,success,2026-05-30 15:19:54,28490.0,28490.0,2,2026-05-31,duplicate_settlement
+T0157964,bank_transfer,success,2026-06-10 07:19:38,15380.0,15380.0,2,2026-06-11,duplicate_settlement
+T0183212,pos_withdrawal,success,2026-06-25 14:26:59,35020.0,35020.0,2,2026-06-26,duplicate_settlement
+T0192769,bank_transfer,success,2026-06-28 04:43:32,10780.0,10780.0,2,2026-06-29,duplicate_settlement
+T0004964,bank_transfer,success,2026-01-26 20:54:12,368650.0,368650.0,1,2026-01-31,late_settlement
+T0008870,bank_transfer,success,2026-01-30 17:26:43,62390.0,62390.0,1,2026-02-02,late_settlement
+T0017766,bank_transfer,success,2026-02-19 11:31:57,13770.0,13770.0,1,2026-02-26,late_settlement
+T0020718,bank_transfer,success,2026-02-23 14:34:32,28810.0,28810.0,1,2026-02-26,late_settlement
+T0021732,pos_withdrawal,success,2026-02-24 19:18:11,25270.0,25270.0,1,2026-03-03,late_settlement
+T0040228,bank_transfer,success,2026-03-20 16:10:14,34650.0,34650.0,1,2026-03-24,late_settlement
+T0041476,bill_payment,success,2026-03-22 07:36:13,9160.0,9160.0,1,2026-03-29,late_settlement
+T0047562,bank_transfer,success,2026-03-27 05:29:38,40710.0,40710.0,1,2026-03-31,late_settlement
+T0047735,card_payment,success,2026-03-27 08:21:11,45460.0,45460.0,1,2026-04-03,late_settlement
+T0050933,bank_transfer,success,2026-03-28 19:02:50,33710.0,33710.0,1,2026-04-01,late_settlement
+T0050986,card_payment,success,2026-03-28 19:25:36,55970.0,55970.0,1,2026-04-02,late_settlement
+T0051008,bill_payment,success,2026-03-28 19:37:23,9340.0,9340.0,1,2026-03-31,late_settlement
+T0051139,bill_payment,success,2026-03-28 20:46:10,7360.0,7360.0,1,2026-03-31,late_settlement
+T0052001,bank_transfer,success,2026-03-29 11:12:36,27030.0,27030.0,1,2026-04-01,late_settlement
+T0052339,card_payment,success,2026-03-29 13:27:03,5550.0,5550.0,1,2026-04-04,late_settlement
+T0053413,bank_transfer,success,2026-03-29 22:28:09,31670.0,31670.0,1,2026-04-05,late_settlement
+T0057008,bank_transfer,success,2026-03-31 11:54:36,24670.0,24670.0,1,2026-04-05,late_settlement
+T0057332,card_payment,success,2026-03-31 13:30:54,42700.0,42700.0,1,2026-04-06,late_settlement
+T0074661,bank_transfer,success,2026-04-20 13:32:48,101840.0,101840.0,1,2026-04-27,late_settlement
+T0076980,bank_transfer,success,2026-04-22 14:32:33,60030.0,60030.0,1,2026-04-25,late_settlement
+T0080181,card_payment,success,2026-04-25 08:27:57,21030.0,21030.0,1,2026-04-30,late_settlement
+T0081619,bill_payment,success,2026-04-25 18:04:36,7840.0,7840.0,1,2026-04-30,late_settlement
+T0081671,card_payment,success,2026-04-25 18:24:37,35200.0,35200.0,1,2026-05-02,late_settlement
+T0083517,card_payment,success,2026-04-26 14:50:26,8690.0,8690.0,1,2026-05-03,late_settlement
+T0085422,bill_payment,success,2026-04-27 10:38:27,3160.0,3160.0,1,2026-05-01,late_settlement
+T0086975,bill_payment,success,2026-04-27 19:49:42,2660.0,2660.0,1,2026-04-30,late_settlement
+T0091765,bank_transfer,success,2026-04-29 13:21:39,7460.0,7460.0,1,2026-05-02,late_settlement
+T0093686,bank_transfer,success,2026-04-30 04:30:32,53030.0,53030.0,1,2026-05-05,late_settlement
+T0094141,bank_transfer,success,2026-04-30 08:34:17,23260.0,23260.0,1,2026-05-04,late_settlement
+T0097442,bank_transfer,success,2026-05-01 09:21:11,12120.0,12120.0,1,2026-05-05,late_settlement
+T0101474,bank_transfer,success,2026-05-06 00:44:31,24360.0,24360.0,1,2026-05-09,late_settlement
+T0102396,card_payment,success,2026-05-07 00:07:30,21620.0,21620.0,1,2026-05-11,late_settlement
+T0104707,bank_transfer,success,2026-05-09 14:00:14,4980.0,4980.0,1,2026-05-16,late_settlement
+T0111145,bank_transfer,success,2026-05-15 16:31:40,9450.0,9450.0,1,2026-05-20,late_settlement
+T0111910,pos_withdrawal,success,2026-05-16 11:20:02,24730.0,24730.0,1,2026-05-23,late_settlement
+T0114086,bank_transfer,success,2026-05-18 07:01:30,59370.0,59370.0,1,2026-05-22,late_settlement
+T0118206,card_payment,success,2026-05-21 11:38:29,25070.0,25070.0,1,2026-05-24,late_settlement
+T0119542,bank_transfer,success,2026-05-22 11:11:52,20270.0,20270.0,1,2026-05-26,late_settlement
+T0119872,bank_transfer,success,2026-05-22 14:51:16,13860.0,13860.0,1,2026-05-26,late_settlement
+T0124395,bank_transfer,success,2026-05-25 10:47:49,104190.0,104190.0,1,2026-05-28,late_settlement
+T0124680,bank_transfer,success,2026-05-25 12:22:28,16720.0,16720.0,1,2026-05-29,late_settlement
+T0128398,bank_transfer,success,2026-05-26 16:51:37,47850.0,47850.0,1,2026-05-29,late_settlement
+T0131620,bank_transfer,success,2026-05-27 17:42:18,12770.0,12770.0,1,2026-06-03,late_settlement
+T0142382,pos_withdrawal,success,2026-05-30 19:25:57,5530.0,5530.0,1,2026-06-04,late_settlement
+T0142913,bank_transfer,success,2026-05-30 22:06:21,15020.0,15020.0,1,2026-06-04,late_settlement
+T0156631,bank_transfer,success,2026-06-09 06:52:54,48060.0,48060.0,1,2026-06-13,late_settlement
+T0157024,bill_payment,success,2026-06-09 12:10:44,5480.0,5480.0,1,2026-06-16,late_settlement
+T0163084,pos_withdrawal,success,2026-06-13 20:44:22,8590.0,8590.0,1,2026-06-19,late_settlement
+T0164665,bill_payment,success,2026-06-15 03:05:45,6050.0,6050.0,1,2026-06-20,late_settlement
+T0172378,bank_transfer,success,2026-06-20 07:46:48,43460.0,43460.0,1,2026-06-27,late_settlement
+T0179607,bill_payment,success,2026-06-24 08:15:35,8590.0,8590.0,1,2026-06-30,late_settlement
+T0181997,bill_payment,success,2026-06-25 09:12:31,2240.0,2240.0,1,2026-06-30,late_settlement
+T0182256,card_payment,success,2026-06-25 10:19:23,8460.0,8460.0,1,2026-07-02,late_settlement
+T0183001,bank_transfer,success,2026-06-25 13:26:16,15670.0,15670.0,1,2026-06-29,late_settlement
+T0183951,bill_payment,success,2026-06-25 17:58:57,13970.0,13970.0,1,2026-06-29,late_settlement
+T0184192,bank_transfer,success,2026-06-25 19:00:57,91220.0,91220.0,1,2026-06-29,late_settlement
+T0192059,card_payment,success,2026-06-27 19:49:02,10430.0,10430.0,1,2026-07-04,late_settlement
+T0194257,bank_transfer,success,2026-06-28 12:10:46,76100.0,76100.0,1,2026-07-02,late_settlement
+T0198368,bank_transfer,success,2026-06-29 10:58:51,20000.0,20000.0,1,2026-07-05,late_settlement
+T0200816,bank_transfer,success,2026-06-29 19:23:12,10450.0,10450.0,1,2026-07-02,late_settlement
+T0000265,card_payment,success,2026-01-08 07:57:50,26740.0,,0,,missing_in_processor
+T0007688,bank_transfer,success,2026-01-29 18:35:58,57330.0,,0,,missing_in_processor
+T0010508,card_payment,success,2026-01-31 18:11:47,12040.0,,0,,missing_in_processor
+T0011510,pos_withdrawal,success,2026-02-03 15:39:18,15230.0,,0,,missing_in_processor
+T0027048,card_payment,success,2026-02-27 19:54:56,39030.0,,0,,missing_in_processor
+T0036046,card_payment,success,2026-03-14 15:20:08,6140.0,,0,,missing_in_processor
+T0037061,bank_transfer,success,2026-03-16 09:10:48,8010.0,,0,,missing_in_processor
+T0049355,pos_withdrawal,success,2026-03-28 02:05:20,4780.0,,0,,missing_in_processor
+T0051871,card_payment,success,2026-03-29 10:23:57,15810.0,,0,,missing_in_processor
+T0053354,card_payment,success,2026-03-29 21:39:18,64240.0,,0,,missing_in_processor
+T0054649,bank_transfer,success,2026-03-30 13:49:26,80780.0,,0,,missing_in_processor
+T0059070,bank_transfer,success,2026-04-01 10:22:49,16020.0,,0,,missing_in_processor
+T0066139,card_payment,success,2026-04-11 11:31:07,19900.0,,0,,missing_in_processor
+T0069158,card_payment,success,2026-04-14 19:30:35,6420.0,,0,,missing_in_processor
+T0070747,card_payment,success,2026-04-16 14:28:06,15550.0,,0,,missing_in_processor
+T0085019,bank_transfer,success,2026-04-27 08:12:25,11460.0,,0,,missing_in_processor
+T0086778,pos_withdrawal,success,2026-04-27 18:36:28,37850.0,,0,,missing_in_processor
+T0087053,bank_transfer,success,2026-04-27 20:24:35,22980.0,,0,,missing_in_processor
+T0090591,bank_transfer,success,2026-04-29 07:33:02,89140.0,,0,,missing_in_processor
+T0092961,bank_transfer,success,2026-04-29 19:15:21,15170.0,,0,,missing_in_processor
+T0094068,bill_payment,success,2026-04-30 08:12:30,7650.0,,0,,missing_in_processor
+T0095478,bill_payment,success,2026-04-30 14:14:37,5310.0,,0,,missing_in_processor
+T0104310,bank_transfer,success,2026-05-09 07:09:45,26700.0,,0,,missing_in_processor
+T0105708,bill_payment,success,2026-05-10 14:00:02,10770.0,,0,,missing_in_processor
+T0106904,bill_payment,success,2026-05-11 16:41:00,2790.0,,0,,missing_in_processor
+T0119488,bank_transfer,success,2026-05-22 10:43:38,19140.0,,0,,missing_in_processor
+T0123822,pos_withdrawal,success,2026-05-25 07:11:45,9890.0,,0,,missing_in_processor
+T0125991,pos_withdrawal,success,2026-05-25 19:45:05,38500.0,,0,,missing_in_processor
+T0126788,bank_transfer,success,2026-05-26 08:10:41,4020.0,,0,,missing_in_processor
+T0131705,pos_withdrawal,success,2026-05-27 18:19:05,5720.0,,0,,missing_in_processor
+T0167460,bill_payment,success,2026-06-16 22:19:54,2340.0,,0,,missing_in_processor
+T0171456,bank_transfer,success,2026-06-19 14:14:01,7360.0,,0,,missing_in_processor
+T0174698,card_payment,success,2026-06-21 13:22:35,47640.0,,0,,missing_in_processor
+T0181053,bank_transfer,success,2026-06-24 20:05:54,13110.0,,0,,missing_in_processor
+T0187710,pos_withdrawal,success,2026-06-26 18:30:26,8540.0,,0,,missing_in_processor
+T0187821,pos_withdrawal,success,2026-06-26 18:58:52,3890.0,,0,,missing_in_processor
+T0191478,bill_payment,success,2026-06-27 17:24:00,4140.0,,0,,missing_in_processor
+T0195142,card_payment,success,2026-06-28 15:18:27,4770.0,,0,,missing_in_processor
+T0204698,bill_payment,success,2026-06-30 14:41:47,8810.0,,0,,missing_in_processor
+T0204866,pos_withdrawal,success,2026-06-30 15:08:30,92010.0,,0,,missing_in_processor
+T0009486,bank_transfer,failed,2026-01-31 08:29:10,50360.0,50360.0,1,2026-02-01,settled_but_failed_in_ledger
+T0014076,pos_withdrawal,failed,2026-02-11 14:23:21,6870.0,6870.0,1,2026-02-12,settled_but_failed_in_ledger
+T0028517,bank_transfer,failed,2026-02-28 13:53:02,96130.0,96130.0,1,2026-03-01,settled_but_failed_in_ledger
+T0042526,bank_transfer,failed,2026-03-23 12:28:19,14760.0,14760.0,1,2026-03-24,settled_but_failed_in_ledger
+T0056436,pos_withdrawal,failed,2026-03-31 09:10:05,8460.0,8460.0,1,2026-04-01,settled_but_failed_in_ledger
+T0130307,bank_transfer,failed,2026-05-27 10:53:18,127250.0,127250.0,1,2026-05-28,settled_but_failed_in_ledger
+T0177590,bank_transfer,failed,2026-06-23 07:11:59,62950.0,62950.0,1,2026-06-24,settled_but_failed_in_ledger
+T0184809,bill_payment,failed,2026-06-25 22:56:18,43180.0,43180.0,1,2026-06-26,settled_but_failed_in_ledger
+T0190490,bank_transfer,failed,2026-06-27 13:23:17,14740.0,14740.0,1,2026-06-28,settled_but_failed_in_ledger
+T0195106,bank_transfer,failed,2026-06-28 15:08:58,62620.0,62620.0,1,2026-06-29,settled_but_failed_in_ledger
+T9000001,,,,,79700.0,1,2026-04-27,unknown_reference
+T9000002,,,,,4600.0,1,2026-01-24,unknown_reference
+T9000003,,,,,73400.0,1,2026-06-08,unknown_reference
+T9000004,,,,,30300.0,1,2026-06-07,unknown_reference
+T9000005,,,,,81300.0,1,2026-02-06,unknown_reference
+T9000006,,,,,76300.0,1,2026-02-25,unknown_reference
+T9000007,,,,,41500.0,1,2026-04-30,unknown_reference
+T9000008,,,,,6500.0,1,2026-05-17,unknown_reference
+T9000009,,,,,76500.0,1,2026-02-21,unknown_reference
+T9000010,,,,,71700.0,1,2026-06-30,unknown_reference
+T9000011,,,,,26000.0,1,2026-06-01,unknown_reference
+T9000012,,,,,16000.0,1,2026-06-17,unknown_reference
+T9000013,,,,,83900.0,1,2026-06-20,unknown_reference
+T9000014,,,,,83100.0,1,2026-03-12,unknown_reference
+T9000015,,,,,41300.0,1,2026-03-07,unknown_reference
+T9000016,,,,,15600.0,1,2026-05-04,unknown_reference
+T9000017,,,,,88900.0,1,2026-03-06,unknown_reference
+T9000018,,,,,4400.0,1,2026-06-14,unknown_reference
+T9000019,,,,,38700.0,1,2026-05-17,unknown_reference
+T9000020,,,,,13100.0,1,2026-06-21,unknown_reference
+T9000021,,,,,13400.0,1,2026-06-11,unknown_reference
+T9000022,,,,,34400.0,1,2026-05-05,unknown_reference
+T9000023,,,,,85500.0,1,2026-04-08,unknown_reference
+T9000024,,,,,9600.0,1,2026-02-06,unknown_reference
+T9000025,,,,,58500.0,1,2026-04-29,unknown_reference

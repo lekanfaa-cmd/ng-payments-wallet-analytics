@@ -1,0 +1,53 @@
+{
+  "transactions_analysed": 207284,
+  "tpv_ngn_total": 3150158500.0,
+  "tpv_first_month": 162734260.0,
+  "tpv_last_month": 913376670.0,
+  "success_rate_overall": 0.9516,
+  "fee_revenue_ngn_total": 2049316.0,
+  "failed_total": 9824,
+  "system_failures": 2389,
+  "system_failed_value_ngn": 45795710.0,
+  "dq_checks_failed": 3,
+  "dq_rows_affected": 19,
+  "incident_flags": [
+    {
+      "bank": "Bank C",
+      "day": "2026-03-14",
+      "attempts": "26",
+      "failed": "13",
+      "failure_rate": "0.5",
+      "normal_failure_rate": "0.09",
+      "z_score": "7.3"
+    },
+    {
+      "bank": "Bank D",
+      "day": "2026-03-06",
+      "attempts": "11",
+      "failed": "5",
+      "failure_rate": "0.4545",
+      "normal_failure_rate": "0.0889",
+      "z_score": "4.3"
+    }
+  ],
+  "recon_matched": 99720,
+  "recon_exceptions": 180,
+  "recon_exception_value_ngn": 5556850.0,
+  "recon_by_category": {
+    "late_settlement": 60,
+    "missing_in_processor": 40,
+    "amount_mismatch": 30,
+    "unknown_reference": 25,
+    "duplicate_settlement": 15,
+    "settled_but_failed_in_ledger": 10
+  },
+  "retention_m3_by_channel": {
+    "referral": 0.5358,
+    "agent": 0.4798,
+    "organic": 0.4785,
+    "paid_social": 0.2774
+  },
+  "fraud_flagged_txns": 86,
+  "fraud_flagged_users": 22,
+  "fraud_flagged_value_ngn": 11552400.0
+}
